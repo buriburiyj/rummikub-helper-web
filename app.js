@@ -239,4 +239,16 @@ $('file').onchange = event => {
   event.target.value = '';
 };
 $('first').onchange = update;
+
+/** Solves a picture the Shortcut put in the address, then takes it out of the history. */
+function loadFromAddress() {
+  if (!location.hash.startsWith('#img=')) return;
+  let bytes = null;
+  try { bytes = Link.imageFromHash(location.hash); } catch { /* reported below */ }
+  history.replaceState(null, '', location.pathname + location.search);
+  if (bytes) load(new Blob([bytes], { type: bytes[0] === 0xff ? 'image/jpeg' : 'image/png' }));
+  else $('status').textContent = '주소의 사진이 깨졌어요. 다시 두 번 두드리거나 붙여넣어 주세요.';
+}
+addEventListener('hashchange', loadFromAddress);
+loadFromAddress();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

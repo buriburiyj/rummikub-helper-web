@@ -22,17 +22,23 @@
   </details>
   <details id="setup">
     <summary>뒷면 두 번 두드리기 설정</summary>
+    <p class="hint">단축어 앱 → ＋ → 아래 동작을 순서대로 추가하고 이름을 "타일"로 저장</p>
     <ol>
-      <li>단축어 앱 → ＋ → <b>스크린샷 찍기</b>, <b>클립보드에 복사</b>, <b>URL 열기</b>(<code>https://buriburiyj.github.io/rummikub-helper-web/</code>) 순서로 넣고 이름을 "타일"로 저장</li>
-      <li>설정 → 손쉬운 사용 → 터치 → 뒷면 탭 → 이중 탭 → "타일"</li>
-      <li>게임에서 뒷면 두 번 두드리기 → 📋 붙여넣기 → 뜨는 "붙여넣기" 누르기</li>
+      <li><b>스크린샷 찍기</b></li>
+      <li><b>이미지 변환</b>: 스크린샷을 <b>JPEG</b>로. 동작을 펼쳐 <b>품질</b>은 가운데, <b>메타데이터 유지</b>는 끔</li>
+      <li><b>Base64 인코딩</b>: 변환된 이미지를 <b>인코딩</b>. 동작을 펼쳐 <b>줄바꿈</b>은 <b>없음</b></li>
+      <li><b>텍스트</b>: <code>https://buriburiyj.github.io/rummikub-helper-web/#img=</code> 를 넣고, 띄어쓰기 없이 바로 뒤에 변수 <b>Base64로 인코딩됨</b> 넣기</li>
+      <li><b>URL 열기</b>: 위의 <b>텍스트</b></li>
     </ol>
+    <p>설정 → 손쉬운 사용 → 터치 → 뒷면 탭 → 이중 탭 → "타일"</p>
+    <p class="hint">안 되면 3~5번 대신 <b>클립보드에 복사</b>, <b>URL 열기</b>(<code>https://buriburiyj.github.io/rummikub-helper-web/</code>)를 넣고, 페이지에서 📋 붙여넣기를 누르세요.</p>
   </details>
 </main>
 <dialog id="picker"></dialog>
 <script src="glyphs.js"></script>
 <script src="solver.js"></script>
 <script src="recognize.js"></script>
+<script src="link.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
