@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>타일 도우미</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <button id="paste" class="paste">📋 붙여넣기</button>
+  <label class="pick">사진에서 고르기
+    <input id="file" type="file" accept="image/*">
+  </label>
+  <label class="opt"><input id="first" type="checkbox"> 아직 첫 등록(30점) 전이에요</label>
+  <p id="status">사진은 휴대폰 밖으로 나가지 않아요.</p>
+  <div id="answer"></div>
+  <details id="edit" hidden>
+    <summary>읽은 타일 확인·고치기</summary>
+    <p class="hint">틀린 타일을 누르면 바꿀 수 있어요.</p>
+    <div id="board"></div>
+  </details>
+  <details id="setup">
+    <summary>뒷면 두 번 두드리기 설정</summary>
+    <ol>
+      <li>단축어 앱 → ＋ → <b>스크린샷 찍기</b>, <b>클립보드에 복사</b>, <b>URL 열기</b>(<code>https://buriburiyj.github.io/rummikub-helper-web/</code>) 순서로 넣고 이름을 "타일"로 저장</li>
+      <li>설정 → 손쉬운 사용 → 터치 → 뒷면 탭 → 이중 탭 → "타일"</li>
+      <li>게임에서 뒷면 두 번 두드리기 → 📋 붙여넣기 → 뜨는 "붙여넣기" 누르기</li>
+    </ol>
+  </details>
+</main>
+<dialog id="picker"></dialog>
+<script src="glyphs.js"></script>
+<script src="solver.js"></script>
+<script src="recognize.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
